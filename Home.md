@@ -1,1 +1,1 @@
-Welcome to the AI.Emoji.Embellisher wiki!
+Welcome to the Apps.Emoji.Embellisher wiki!
