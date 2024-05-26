@@ -8,7 +8,7 @@
 
 <p align="justify">
 
-During Google Summer of Code 2024, I will be working on the Embellisher App for Rocket.Chat. This app provides open-source LLM integrations for Rocket.Chat, enabling developers to transform plain text messages into emojified and embellished text within Rocket.Chat channels.
+During Google Summer of Code 2024, I will be working on the Embellisher App for Rocket.Chat. This app provides open-source LLM integrations for Rocket.Chat, enabling users to transform plain text messages into emojified and embellished text within Rocket.Chat channels.
 
 I intend to maintain this wiki as a summary report of my GSoC work and as a quick guide for future GSoC aspirants.
 </p>
