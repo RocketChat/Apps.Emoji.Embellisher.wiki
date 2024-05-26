@@ -1,5 +1,5 @@
 <h1 align="center">
-    Goals for Embellisher App
+    🎯 Goals for Embellisher App
 </h1>
 
 <p align="center">    
