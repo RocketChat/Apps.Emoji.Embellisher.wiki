@@ -1,1 +1,3 @@
-<h1 align="center">[Embellisher App](https://github.com/RocketChat/Apps.Emoji.Embellisher) for [Rocket.Chat](https://www.rocket.chat/)</h1>
+<h1 align="center">
+    <a href="https://github.com/RocketChat/Apps.Emoji.Embellisher">Embellisher App</a> for <a href="https://rocket.chat">Rocket.Chat</a>
+</h1>
