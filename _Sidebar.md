@@ -1,1 +1,1 @@
-![Designer](https://github.com/RocketChat/Apps.Emoji.Embellisher/assets/107111616/6d8a6f26-724f-4bb6-bb42-69469fe0c60d)
+![Designer (1)](https://github.com/RocketChat/Apps.Emoji.Embellisher/assets/107111616/d1c4b470-34fb-4e82-9a57-f25547af54fd)
