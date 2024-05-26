@@ -1,3 +1,3 @@
-![image](https://github.com/RocketChat/Apps.Emoji.Embellisher/assets/107111616/4f984e29-de0a-48ef-9abe-08feefcfcf53)
+![GSoC Banner](https://github.com/RocketChat/Apps.Emoji.Embellisher/assets/107111616/e07b147c-89cb-4e60-8d38-41520ba2527a)
 
 
