@@ -3,5 +3,5 @@
 </h1>
 
 <div align="center">
-    <img width="630" alt="logo" src="https://github.com/RocketChat/Apps.Emoji.Embellisher/assets/107111616/4aba229b-ea21-4db2-ba5a-56b79fc13d61">
+    <img width="630" alt="logo" src="https://github.com/RocketChat/Apps.Emoji.Embellisher/assets/107111616/fbc9f248-9b0e-4773-8621-8260d8759412">
 </div>
