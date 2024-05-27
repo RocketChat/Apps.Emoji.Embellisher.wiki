@@ -6,7 +6,7 @@
 
 | Timeline | Work Plan | 
 | :------: | :--------:|
-| **May 27 - June 2** | <div align="left"> <ul><li>Design more prompts that could potentially fulfill our use case for emojifying and embellishing our texts, including prompts for use cases such as marketing and PR messages.</li> <li>Test the list of available LLMs against the designed prompts to conduct comparative analysis and finalize a few potential LLMs.</li> <div> |
+| **May 27 - June 2** | <div align="left"> <ul> <li>Design prompts that could potentially give responses to fulfill our use case for emojifying and embellishing our texts, including prompts for use cases such as marketing and PR messages.</li> <li>Test available LLMs against the designed prompts to conduct comparative analysis and finalize a few potential LLMs and prompt designs.</li> </ul> <div> |
 | **June 3 - 9** | <div align="left"> <ul><li>Structure and organize the implementation code from the proof of concept into files and folders systematically as submodules, following a standardized template similar to that used in GitHub, Whiteboard, and Notion Apps. This will ensure adherence to best coding practices.</li> <li>Implement functions to execute the inference API of LLMs or, if needed, implement and deploy the models locally for testing purposes.</li> <li>Integrate the slash command `\embellish <text>` with the designed pre-prompts and the functions that execute the LLMs.</li> <div> |
 
 </div>
