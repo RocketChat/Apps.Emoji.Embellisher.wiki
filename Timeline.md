@@ -11,5 +11,6 @@
 | **June 10 - 16** | <div align="left"> <ul><li>Redesign the sectional block that visualizes the interactive user notified message to ensure that the text occupies the full width of the room.</li> <li>Adjust any action buttons by adding, removing, or redesigning them based on suggestions.</li> <li>Finish the logic for the send action button.</li> <div> |
 | **June 17 - 23** | <div align="left"> <ul><li>Design and make necessary changes to the proposed UI of the regenerate modal that appears when the action button is pressed.</li> <li>Implement the backend flow of the regenerate modal to process the prompts, as well as model parameters, and pass them to the functions that execute the LLMs.</li> <div> |
 | **June 24 - 30** | <div align="left"> <ul><li>Implement the modal and functionality of the edit action button for users to edit the generated text and send it to the channel.</li> <li>Implement the modal and functionality of the forward action button for users to forward the generated text and send it to other channels.</li> <div> |
+| **July 1 - 7** | <div align="left"> <ul><li>Document all the work completed thus far in README files, create a presentation, and prepare for the evaluation.</li> <li>Demonstrate the full functionality of all the above completed tasks to the mentors before the midterm deadline.</li> <div> |
 
 </div>
