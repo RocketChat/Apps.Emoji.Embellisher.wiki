@@ -1,3 +1,3 @@
 <h1 align="center">
-    🧑‍💻 Learnings of GSoC Period
+    🧑‍💻 GSoC Period Insights
 </h1>
