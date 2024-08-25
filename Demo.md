@@ -12,6 +12,13 @@
 Upon installing the Embellisher App, users will receive a welcoming message that introduces them to its functionalities. This message includes an overview of the app's features and essential information to help them get started.
 </p>
 
+<div align="center">  
+
+https://github.com/user-attachments/assets/8ba55ba8-124d-40ee-bc02-6fbea4a893e4
+
+</div>
+
+
 ## 📖 Helper Message
 
 <p align="justify">  
