@@ -61,7 +61,7 @@ Text embellishment plays a vital role in enhancing communication, fostering enga
 </h1>
 
 <p align="center">    
-    This wiki page provides a video demonstration for each feature of the Embellisher App.
+    This section provides a video demonstration for each feature of the Embellisher App.
 </p>
 
 ## 📦 On Installation Message
@@ -209,7 +209,7 @@ During the coding period, I divided my work into several modular features, each 
 </h1>
 
 <p align="center">    
-    This wiki page details my key learnings and roadblocks I faced during the GSoC period.
+    This section details my key learnings and roadblocks I faced during the GSoC period.
 </p>
 
 
