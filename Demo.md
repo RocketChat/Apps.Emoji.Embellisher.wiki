@@ -18,3 +18,44 @@ Upon installing the Embellisher App, users will receive a welcoming message that
 Users can utilize the <code>/embellish help</code> command to quickly access information about all the available subcommands in our app. This command assists users by providing a list of commands along with explanations for each one."
 </p>
 
+## ✨ Embellish Command
+
+<p align="justify">  
+This is the main slash command which enables users to emojify and embellish their plain text messages using <code>/embellish</code> followed by their text messages.
+</p>
+
+## 🧱 Block Action Functionalities 
+
+<p align="justify"> 
+These block action buttons are used to perform forward, edit, redo and send operations:
+</p>
+
+<div align="justify">  
+
+1. Forward button provides an interactive modal with an input field, to enter a channel name where a user wants to inject the LLM-generated response.
+2. Edit and Send button provides an interactive edit modal that allows users to edit the generated response and send it into the current channel respectively.
+3. Redo button allows users to regenerate the LLM response using the redo modal to adjust the level of emojification and to provide any additional instruction prompts as needed.
+
+</div>
+
+## 🖥️ Model Selection and Command 
+
+<p align="justify">  
+Users can choose a model from the various in-house LLMs available for message embellishment. Additionally, users have the option to provide access to their own LLM APIs in the app settings. They can then verify their selected in-house LLM using the <code>/embellish model</code>  command, which provides details about the chosen model.
+</p>
+
+## 💼 Use-case Selection
+
+<p align="justify">  
+Allows users to choose from a variety of use cases based on their communication needs, such as event promotions, marketing and sales, or customer support. Consequently, the app internally selects the appropriate prompts for the chosen use case. For example:
+</p>
+
+<div align="justify">  
+
+1. The default <code>Text Communication</code> use case offers a system prompt designed to emojify your text messages, enhancing your communication.
+2. In contrast, the <code>Event Promotions</code> use case provides a system prompt that not only emojifies but also embellishes and formats user messages in an appealing manner for business communication.
+
+</div>
+
+
+
