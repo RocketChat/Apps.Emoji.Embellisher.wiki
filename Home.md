@@ -1,5 +1,5 @@
 <h1 align="center">
-    <a href="https://github.com/RocketChat/Apps.Emoji.Embellisher">Embellisher App</a> for <a href="https://rocket.chat">Rocket.Chat</a>
+    <a href="https://github.com/RocketChat/Apps.Emoji.Embellisher">🚀 Embellisher App</a> for <a href="https://rocket.chat">Rocket.Chat</a>
 </h1>
 
 <div align="center">
@@ -18,7 +18,7 @@ This wiki is used to maintain a summary report of my GSoC work and as a quick gu
 Text embellishment is a natural language generation problem that aims to enhance the lexical and syntactic complexity of a text while retaining the same semantic information and meaning. This is often achieved by incorporating emojis, punctuation, and additional details to make the text more interesting and engaging. This wiki delves into the implementation details of the Embellisher App for Rocket.Chat. This app will enable users to generate emojified / embellished text messages from plain text messages they enter in the message box using open-source LLMs. Upon generation, the user will be notified with an interactive message that only the sender can see. Using the interactive action button, the user can copy, edit, redo, or send the embellished text message.
 </p>
 
-## 🚀 Benefits to Community
+## 🌟 Benefits to Community
 <p align="justify">
 Text embellishment plays a vital role in enhancing communication, fostering engagement, conveying emotion, encouraging social sharing, and making written content more memorable and impactful. By leveraging creative elements effectively, writers can create content that not only informs but also entertains, inspires, and connects with readers. Thus, the importance of text embellishment lies in its ability to enhance communication.
 </p>
