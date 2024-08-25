@@ -25,11 +25,23 @@ https://github.com/user-attachments/assets/8ba55ba8-124d-40ee-bc02-6fbea4a893e4
 Users can utilize the <code>/embellish help</code> command to quickly access information about all the available subcommands in our app. This command assists users by providing a list of commands along with explanations for each one."
 </p>
 
+<div align="center">  
+
+https://github.com/user-attachments/assets/ad46a7b8-f9e2-4076-a624-31dcee863fda
+
+</div>
+
 ## ✨ Embellish Command
 
 <p align="justify">  
 This is the main slash command which enables users to emojify and embellish their plain text messages using <code>/embellish</code> followed by their text messages.
 </p>
+
+<div align="center">  
+
+https://github.com/user-attachments/assets/c67b81fa-3ae5-46ca-bf0a-0ba7332e76d4
+
+</div>
 
 ## 🧱 Block Action Functionalities 
 
@@ -45,11 +57,23 @@ These block action buttons are used to perform forward, edit, redo and send oper
 
 </div>
 
+<div align="center">  
+
+https://github.com/user-attachments/assets/2ce3d81b-843a-44c5-97ef-83314e896482
+
+</div>
+
 ## 🖥️ Model Selection and Command 
 
 <p align="justify">  
 Users can choose a model from the various in-house LLMs available for message embellishment. Additionally, users have the option to provide access to their own LLM APIs in the app settings. They can then verify their selected in-house LLM using the <code>/embellish model</code>  command, which provides details about the chosen model.
 </p>
+
+<div align="center">  
+
+https://github.com/user-attachments/assets/d8c5acf7-c212-4ebb-b0a6-5475114c9e49
+
+</div>
 
 ## 💼 Use-case Selection
 
@@ -64,5 +88,10 @@ Allows users to choose from a variety of use cases based on their communication 
 
 </div>
 
+<div align="center">  
+
+https://github.com/user-attachments/assets/e7fd7f3d-9818-4378-bd2b-a39727fa095c
+
+</div>
 
 
