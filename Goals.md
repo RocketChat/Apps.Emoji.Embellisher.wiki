@@ -23,5 +23,10 @@
 </div>
 
 ## 🎁 Extras
+
+<div align="justify">
+
 - [ ] **1. LLM Response Streaming:** Modification of the LLM inference handler to allow streamed response generation at the client side.
 - [ ] **2. Marketplace Deployment:** Publish the Embellisher App on the Rocket.Chat Apps Marketplace.
+
+</div>
