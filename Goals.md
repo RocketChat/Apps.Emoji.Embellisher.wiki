@@ -7,6 +7,9 @@
 </p>
 
 ## 📦 Deliverables
+
+<div align="justify">
+
 - [x] **1. Slash Command Interface:** Enables users to emojify and embellish their plain text messages using **`/embellish`** slash command.
 - [x] **2. Interactive Notified Messages:** The LLM generated response is notified with block action buttons to perform forward, edit, redo and send operations.
 - [x] **3. Forward Functionality:** Provides an interactive modal with an input field, to enter a channel name where a user wants to inject the LLM-generated response.
@@ -17,6 +20,7 @@
 - [x] **8. Subcommand Interface:** The **`/embellish model`** and **`/embellish help`** subcommands inform users of the current model in use and provide a brief overview of the app's functionality, respectively.
 - [x] **9. On Installation Message:** When users install the Embellisher app from the marketplace, they are introduced to the app by our bot. The welcome message explains the basics of the app, outlines the setup requirements, and provides guidance on how to get started.
 
+</div>
 
 ## 🎁 Extras
 - [ ] **1. LLM Response Streaming:** Modification of the LLM inference handler to allow streamed response generation at the client side.
