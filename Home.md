@@ -23,6 +23,8 @@ Text embellishment is a natural language generation problem that aims to enhance
 Text embellishment plays a vital role in enhancing communication, fostering engagement, conveying emotion, encouraging social sharing, and making written content more memorable and impactful. By leveraging creative elements effectively, writers can create content that not only informs but also entertains, inspires, and connects with readers. Thus, the importance of text embellishment lies in its ability to enhance communication.
 </p>
 
+<br />
+
 <h1 align="center">
     🎯 Goals for Embellisher App
 </h1>
@@ -55,6 +57,8 @@ Text embellishment plays a vital role in enhancing communication, fostering enga
 - [ ] **2. Marketplace Deployment:** Publish the Embellisher App on the Rocket.Chat Apps Marketplace.
 
 </div>
+
+<br />
 
 <h1 align="center">
     📺 Embellisher App Demo
@@ -152,6 +156,8 @@ https://github.com/user-attachments/assets/e7fd7f3d-9818-4378-bd2b-a39727fa095c
 
 </div>
 
+<br />
+
 <h1 align="center">
     💡 Contributions to <a href="https://github.com/RocketChat/Apps.Emoji.Embellisher">Embellisher App</a>
 </h1>
@@ -204,6 +210,8 @@ During the coding period, I divided my work into several modular features, each 
 
 </div>
 
+<br />
+
 <h1 align="center">
     🧑‍💻 GSoC Learning Insights
 </h1>
@@ -237,6 +245,8 @@ During the coding period, I divided my work into several modular features, each 
 2) **In-House Llama-70B Delayed Response:** A major issue I faced was the delayed response when my app used the larger in-house model, Llama-70B. Due to the extended response time, the default app, Rocket.Cat, would notify an error, even though the required response would eventually be received after a few more seconds. The same issue arose when regenerating LLM responses with larger models; the modal interaction responder would trigger an error, but the result would still be obtained. The solution involved implementing LLM stream responses, which prevented errors and allowed me to receive responses in chunks, similar to how ChatGPT functions. However, in the Rocket.Chat apps system, notification messages cannot be deleted during a session, so after each chunk is received, a new notification appears instead of modifying the previous one. This is an issue I will continue to work on with my mentor.
 
 </div>
+
+<br />
 
 <h1 align="center">
     🤝 Appreciations & Networking
